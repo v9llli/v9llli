@@ -7,7 +7,7 @@ I'm all about **data**. Here's me, the way my pipelines would see it:
   "name": "Khalid",
   "location": "Saudi Arabia 🇸🇦",
   "education": "Computer Science, King Khalid University 🎓",
-  "focus": ["data analysis", "data engineering"],
+  "focus": ["data engineering", "software engineering"],
   "daily_drivers": ["Python", "SQL", "Power BI"],
   "happiest_when": "a messy dataset finally makes sense 🧹",
   "side_quest": "taught web dev to 300+ people in a bootcamp 👨‍🏫",
